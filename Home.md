@@ -7,7 +7,7 @@ https://www.arduino.cc/en/Main/Software
 http://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/ 
 
 3. Build the circuit
-![](https://github.com/techtembo/ESP-To-IFTTT/blob/master/nodemcu_esp8266_motion_sensor.png)
+https://github.com/techtembo/ESP8266_PIR_IFTTT/blob/master/nodemcu_esp8266_motion_sensor.png
 
 4. Create account at http://maker.ifttt.com
 
